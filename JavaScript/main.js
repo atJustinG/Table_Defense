@@ -1,6 +1,10 @@
 import * as THREE from 'three';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { camera } from './camera.js';
+import { renderer } from './scene.js';
+import { scene } from './scene.js';
 
-const controls = new OrbitControls(camera, renderer.domElement);
-const loader = new GLTFLoader();
+
+renderer.setAnimationLoop(renderer.render(scene, camera));
+
+
+
