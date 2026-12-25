@@ -13,7 +13,7 @@ const tischGeometry = new THREE.BoxGeometry(tischLaenge, tischHoehe, tischBreite
 const tischMesh = new THREE.MeshStandardMaterial({color: 0xffffff});
 const tisch = new THREE.Mesh(tischGeometry, tischMesh);
 tisch.position.set(0, tischVerrschiebungAufNull, 0);
-export const group = new THREE.Group();
+export const GROUP = new THREE.Group();
 
 
-group.add(tisch);
+GROUP.add(tisch);

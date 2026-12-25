@@ -1,17 +1,17 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { camera } from './camera.js';
-import { renderer } from './scene.js';
-import { scene } from './scene.js';
-import { group } from './board.js';
+import { CAMERA } from './camera.js';
+import { RENDERER } from './scene.js';
+import { SCENE } from './scene.js';
+import { GROUP } from './board.js';
 
-scene.add(group);
+SCENE.add(GROUP);
 
 function animate(){
-    renderer.render(scene, camera);
+    RENDERER.render(SCENE, CAMERA);
 }
 
-renderer.setAnimationLoop(animate);
+RENDERER.setAnimationLoop(animate);
 
 
 
