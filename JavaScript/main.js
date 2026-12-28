@@ -10,7 +10,7 @@ function animate(){
     RENDERER.render(SCENE, CAMERA);
 }
 
-const camera = setupControls(RENDERER.domElement);
+const CAMERA = setupControls(RENDERER.domElement);
 RENDERER.setAnimationLoop(animate);
 
 

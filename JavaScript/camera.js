@@ -32,10 +32,8 @@ export function setupControls(domElement){
 
         controls.target.z = zMargin;
         controls.target.x = xMargin;
-        
+
         CAMERA.position.add(new THREE.Vector3(xMargin, 0, zMargin)).sub(copyZeroPosition);
-        
-        
     });
 
     return controls;
